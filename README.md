@@ -2,7 +2,7 @@
 
 A complete, realistic enterprise campus network built and documented for **Cisco Packet Tracer**: a multi-tier campus topology featuring VLAN segmentation, IEEE 802.1Q trunking, LACP EtherChannel link aggregation, Router-on-a-Stick inter-VLAN routing, and basic device security. Every device's full configuration is included below and as a ready-to-paste file in `configs/`.
 
-![Network Topology](topology.png)
+![Network Topology](screenshots/topology.png)
 
 > *Topology diagram of the final design. Interface, VLAN, and subnet labels match the configurations in this repository exactly.*
 
